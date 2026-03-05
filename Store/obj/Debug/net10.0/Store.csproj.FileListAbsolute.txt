@@ -1,0 +1,14 @@
+D:\Cursos\C#\projetos\Store\Store\bin\Debug\net10.0\Store.exe
+D:\Cursos\C#\projetos\Store\Store\bin\Debug\net10.0\Store.deps.json
+D:\Cursos\C#\projetos\Store\Store\bin\Debug\net10.0\Store.runtimeconfig.json
+D:\Cursos\C#\projetos\Store\Store\bin\Debug\net10.0\Store.dll
+D:\Cursos\C#\projetos\Store\Store\bin\Debug\net10.0\Store.pdb
+D:\Cursos\C#\projetos\Store\Store\obj\Debug\net10.0\Store.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cursos\C#\projetos\Store\Store\obj\Debug\net10.0\Store.AssemblyInfoInputs.cache
+D:\Cursos\C#\projetos\Store\Store\obj\Debug\net10.0\Store.AssemblyInfo.cs
+D:\Cursos\C#\projetos\Store\Store\obj\Debug\net10.0\Store.csproj.CoreCompileInputs.cache
+D:\Cursos\C#\projetos\Store\Store\obj\Debug\net10.0\Store.dll
+D:\Cursos\C#\projetos\Store\Store\obj\Debug\net10.0\refint\Store.dll
+D:\Cursos\C#\projetos\Store\Store\obj\Debug\net10.0\Store.pdb
+D:\Cursos\C#\projetos\Store\Store\obj\Debug\net10.0\Store.genruntimeconfig.cache
+D:\Cursos\C#\projetos\Store\Store\obj\Debug\net10.0\ref\Store.dll
